@@ -1,0 +1,6 @@
+---
+- name: Применение роли manage_users на узлах
+  hosts: nodes
+  gather_facts: false
+  roles:
+    - create_user
